@@ -1,0 +1,47 @@
+# Built application files & APKs / AABs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.aar
+/apk/
+**/apk/
+output-metadata.json
+
+# Gradle & build outputs
+.gradle/
+**/.gradle/
+**/wrapper/dists/
+*.part
+*.lck
+build/
+*/build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration & sensitive signing credentials
+local.properties
+**/local.properties
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+
+# Android Studio / IntelliJ / VS Code IDE caches
+.idea/
+**/.idea/
+*.iml
+*.iws
+*.ipr
+*.hprof
+.vscode/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Workspace preview helper
+android-preview/
