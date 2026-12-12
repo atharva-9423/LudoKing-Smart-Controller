@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top Header Bar -->
+    <dimen name="home_top_bar_height">60dp</dimen>
+    <dimen name="home_avatar_size">44dp</dimen>
+    <dimen name="home_xp_size">18dp</dimen>
+    <dimen name="home_xp_text_size">10sp</dimen>
+    <dimen name="home_top_icon_size">28dp</dimen>
+    <dimen name="home_mail_height">24dp</dimen>
+    <dimen name="home_pill_height">26dp</dimen>
+    <dimen name="home_diamond_pill_width">90dp</dimen>
+    <dimen name="home_coins_pill_width">102dp</dimen>
+    <dimen name="home_pill_icon_size">22dp</dimen>
+    <dimen name="home_pill_plus_size">20dp</dimen>
+    <dimen name="home_pill_text_size">13sp</dimen>
+
+    <!-- Right-edge Controls -->
+    <dimen name="home_chest_w">42dp</dimen>
+    <dimen name="home_chest_h">52dp</dimen>
+    <dimen name="home_chest_rays_size">84dp</dimen>
+    <dimen name="home_mascot_w">52dp</dimen>
+    <dimen name="home_mascot_h">52dp</dimen>
+    <dimen name="home_help_size">33dp</dimen>
+
+    <!-- Center Logo & Mode Rows -->
+    <dimen name="home_logo_height">154dp</dimen>
+    <dimen name="home_mode_card_w">116dp</dimen>
+    <dimen name="home_mode_card_h">102dp</dimen>
+    <dimen name="home_mode_row1_gap">3dp</dimen>
+    <dimen name="home_mode_row2_gap">14dp</dimen>
+    <dimen name="home_mode_row2_top">4dp</dimen>
+
+    <!-- Row 3 & Season Claim -->
+    <dimen name="home_row3_side_w">64dp</dimen>
+    <dimen name="home_row3_side_h">59dp</dimen>
+    <dimen name="home_row3_side_gap">28dp</dimen>
+    <dimen name="home_row3_tmnt_w">111dp</dimen>
+    <dimen name="home_row3_tmnt_h">84dp</dimen>
+    <dimen name="home_claim_w">160dp</dimen>
+    <dimen name="home_claim_h">58dp</dimen>
+
+    <!-- Bottom Corner Promos & Bottom Nav -->
+    <dimen name="home_ad_w">78dp</dimen>
+    <dimen name="home_ad_h">100dp</dimen>
+    <dimen name="home_spin_w">74dp</dimen>
+    <dimen name="home_spin_h">80dp</dimen>
+    <dimen name="home_bottom_bar_height">64dp</dimen>
+    <dimen name="home_bottom_icon_size">28dp</dimen>
+    <dimen name="home_bottom_text_size">11sp</dimen>
+    <dimen name="home_badge_new_text_size">8sp</dimen>
+</resources>

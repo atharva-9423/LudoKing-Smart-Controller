@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 7-inch Tablets / Foldables (sw600dp, ~1.28x scale) -->
+    <dimen name="home_top_bar_height">74dp</dimen>
+    <dimen name="home_avatar_size">56dp</dimen>
+    <dimen name="home_xp_size">22dp</dimen>
+    <dimen name="home_xp_text_size">12sp</dimen>
+    <dimen name="home_top_icon_size">34dp</dimen>
+    <dimen name="home_mail_height">30dp</dimen>
+    <dimen name="home_pill_height">32dp</dimen>
+    <dimen name="home_diamond_pill_width">114dp</dimen>
+    <dimen name="home_coins_pill_width">130dp</dimen>
+    <dimen name="home_pill_icon_size">28dp</dimen>
+    <dimen name="home_pill_plus_size">24dp</dimen>
+    <dimen name="home_pill_text_size">16sp</dimen>
+
+    <dimen name="home_chest_w">54dp</dimen>
+    <dimen name="home_chest_h">68dp</dimen>
+    <dimen name="home_chest_rays_size">108dp</dimen>
+    <dimen name="home_mascot_w">68dp</dimen>
+    <dimen name="home_mascot_h">68dp</dimen>
+    <dimen name="home_help_size">42dp</dimen>
+
+    <dimen name="home_logo_height">200dp</dimen>
+    <dimen name="home_mode_card_w">148dp</dimen>
+    <dimen name="home_mode_card_h">130dp</dimen>
+    <dimen name="home_mode_row1_gap">10dp</dimen>
+    <dimen name="home_mode_row2_gap">20dp</dimen>
+    <dimen name="home_mode_row2_top">6dp</dimen>
+
+    <dimen name="home_row3_side_w">82dp</dimen>
+    <dimen name="home_row3_side_h">76dp</dimen>
+    <dimen name="home_row3_side_gap">36dp</dimen>
+    <dimen name="home_row3_tmnt_w">142dp</dimen>
+    <dimen name="home_row3_tmnt_h">108dp</dimen>
+    <dimen name="home_claim_w">205dp</dimen>
+    <dimen name="home_claim_h">74dp</dimen>
+
+    <dimen name="home_ad_w">98dp</dimen>
+    <dimen name="home_ad_h">126dp</dimen>
+    <dimen name="home_spin_w">94dp</dimen>
+    <dimen name="home_spin_h">102dp</dimen>
+    <dimen name="home_bottom_bar_height">76dp</dimen>
+    <dimen name="home_bottom_icon_size">34dp</dimen>
+    <dimen name="home_bottom_text_size">13sp</dimen>
+    <dimen name="home_badge_new_text_size">10sp</dimen>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 10-inch Tablets (sw720dp, ~1.45x scale) -->
+    <dimen name="home_top_bar_height">82dp</dimen>
+    <dimen name="home_avatar_size">62dp</dimen>
+    <dimen name="home_xp_size">25dp</dimen>
+    <dimen name="home_xp_text_size">14sp</dimen>
+    <dimen name="home_top_icon_size">38dp</dimen>
+    <dimen name="home_mail_height">34dp</dimen>
+    <dimen name="home_pill_height">36dp</dimen>
+    <dimen name="home_diamond_pill_width">128dp</dimen>
+    <dimen name="home_coins_pill_width">146dp</dimen>
+    <dimen name="home_pill_icon_size">32dp</dimen>
+    <dimen name="home_pill_plus_size">28dp</dimen>
+    <dimen name="home_pill_text_size">18sp</dimen>
+
+    <dimen name="home_chest_w">62dp</dimen>
+    <dimen name="home_chest_h">78dp</dimen>
+    <dimen name="home_chest_rays_size">124dp</dimen>
+    <dimen name="home_mascot_w">76dp</dimen>
+    <dimen name="home_mascot_h">76dp</dimen>
+    <dimen name="home_help_size">48dp</dimen>
+
+    <dimen name="home_logo_height">228dp</dimen>
+    <dimen name="home_mode_card_w">168dp</dimen>
+    <dimen name="home_mode_card_h">148dp</dimen>
+    <dimen name="home_mode_row1_gap">14dp</dimen>
+    <dimen name="home_mode_row2_gap">24dp</dimen>
+    <dimen name="home_mode_row2_top">8dp</dimen>
+
+    <dimen name="home_row3_side_w">92dp</dimen>
+    <dimen name="home_row3_side_h">85dp</dimen>
+    <dimen name="home_row3_side_gap">42dp</dimen>
+    <dimen name="home_row3_tmnt_w">160dp</dimen>
+    <dimen name="home_row3_tmnt_h">122dp</dimen>
+    <dimen name="home_claim_w">232dp</dimen>
+    <dimen name="home_claim_h">84dp</dimen>
+
+    <dimen name="home_ad_w">112dp</dimen>
+    <dimen name="home_ad_h">144dp</dimen>
+    <dimen name="home_spin_w">106dp</dimen>
+    <dimen name="home_spin_h">114dp</dimen>
+    <dimen name="home_bottom_bar_height">84dp</dimen>
+    <dimen name="home_bottom_icon_size">38dp</dimen>
+    <dimen name="home_bottom_text_size">15sp</dimen>
+    <dimen name="home_badge_new_text_size">11sp</dimen>
+</resources>
